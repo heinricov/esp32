@@ -17,7 +17,7 @@ Keypad keypad = Keypad(makeKeymap(keys), rowPins, colPins, 4, 4);
 
 // Indeks 0 s/d 9 sesuai tombol angka
 const char* groups[10] = {
-  ".,-", "ABC", "DEF", "GHI", "JKL",
+  " .,-", "ABC", "DEF", "GHI", "JKL",
   "MNO", "PQR", "STU", "VWX", "YZ"
 };
 
